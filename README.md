@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Stanley Nwaiwu
 
-<!--
-**stanleynwaiwu/stanleynwaiwu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Fullstack Engineer | React | Node.js | MongoDB | Express**
 
-Here are some ideas to get you started:
+I'm passionate about building elegant and efficient solutions that make life easier.  
+This GitHub showcases my professional and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+---
+
+### 🚀 Featured Projects
+- [Live Sports Update Website](#)
+- [FocusNest Productivity App](#)
+- [Emergency Assistance Locator](#)
+
+---
+
+### 🌐 Connect with Me
+[🌍 Portfolio](https://www.inmatch.com.ng)  
+[💼 LinkedIn](https://linkedin.com/in/stanleynwaiwu)  
+[💻 GitHub](https://github.com/stanleynwaiwu)  
+[📧 Email](mailto:your-email@gmail.com)
+
+---
+
+⭐ *"Code is poetry in motion — I build with purpose, not just syntax."*
+
 -->
